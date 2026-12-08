@@ -1,0 +1,76 @@
+{
+ "files": {
+  "Xenova/opus-mt-en-ar/config.json": {
+   "size": 1389
+  },
+  "Xenova/opus-mt-en-ar/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-ar/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 59078120
+  },
+  "Xenova/opus-mt-en-ar/onnx/encoder_model_quantized.onnx": {
+   "size": 51773854
+  },
+  "Xenova/opus-mt-en-ar/tokenizer.json": {
+   "size": 6748848
+  },
+  "Xenova/opus-mt-en-ar/tokenizer_config.json": {
+   "size": 282
+  },
+  "Xenova/opus-mt-en-ru/config.json": {
+   "size": 1376
+  },
+  "Xenova/opus-mt-en-ru/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-ru/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 58931576
+  },
+  "Xenova/opus-mt-en-ru/onnx/encoder_model_quantized.onnx": {
+   "size": 51628446
+  },
+  "Xenova/opus-mt-en-ru/tokenizer.json": {
+   "size": 7205388
+  },
+  "Xenova/opus-mt-en-ru/tokenizer_config.json": {
+   "size": 280
+  },
+  "Xenova/opus-mt-en-uk/config.json": {
+   "size": 1376
+  },
+  "Xenova/opus-mt-en-uk/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-uk/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 58451180
+  },
+  "Xenova/opus-mt-en-uk/onnx/encoder_model_quantized.onnx": {
+   "size": 51151774
+  },
+  "Xenova/opus-mt-en-uk/tokenizer.json": {
+   "size": 6922026
+  },
+  "Xenova/opus-mt-en-uk/tokenizer_config.json": {
+   "size": 280
+  },
+  "Xenova/opus-mt-en-zh/config.json": {
+   "size": 1503
+  },
+  "Xenova/opus-mt-en-zh/generation_config.json": {
+   "size": 293
+  },
+  "Xenova/opus-mt-en-zh/onnx/decoder_model_merged_quantized.onnx": {
+   "size": 60212804
+  },
+  "Xenova/opus-mt-en-zh/onnx/encoder_model_quantized.onnx": {
+   "size": 52899742
+  },
+  "Xenova/opus-mt-en-zh/tokenizer.json": {
+   "size": 6380952
+  },
+  "Xenova/opus-mt-en-zh/tokenizer_config.json": {
+   "size": 282
+  }
+ }
+}
